@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBEROI COMPANY REGISTRATION FORM</title>
+</head>
+<body>
+    <form>
+
+   <fieldset>
+   <legend><h1><b> OBEROI COMPANY REGISTRATION FORM</b></h1></legend>
+    name: <input type="text" name="name"><br><br>
+    email: <input type="email" name="email"><br><br>
+    phone number: <input type="tel" name="phone"><br><br>
+   </fieldset>
+ 
+    <fieldset> 
+    <legend><h2>Company Information</h2></legend>
+    company name:<input type="text" name="company_name"><br><br>
+    company website: <input type="url" name="company_website"><br><br>
+    <label for="size">Company size</label>
+    <select id="size" name="size" required>
+        <option value="">Select size</option>
+        <option value="1-10">1-10 employees</option>
+        <option value="11-50">11-50 employees</option>
+        <option value="51-200">51-200 employees</option>
+        <option value="201-500">201-500 employees</option>
+        <option value="501-1000">501-1000 employees</option>
+        <option value="1001+">1001+ employees</option>
+    </select><br><br>
+    industry: <input type="text" name="industry"><br><br>
+    </fieldset>
+    
+    <fieldset>
+        <legend><h3><b>Service Request</b></h3></legend>
+        <Label>Service Type</Label><br>
+        <input type="radio" id="Consulting" name="service" value="Consulting" required/>
+        <label for="consulting">Consulting</label>
+        <input type="radio" id="Development" name="service" value="Development"/>
+        <label for="Development">Development</label>
+        <input type="radio" id="Marketing" name="service" value="Marketing"/>
+        <label for="Marketing">Marketing</label>
+        <input type="radio" id="Support" name="service" value="Support"/>
+        <label for="Support">Support</label><br><br>
+
+        <legend><h3><b>Preferred Method of Contact</b></h3></legend>
+        <label for="method_of_contact">Method of contact</label><br>
+        <input type="checkbox" id="Email" name="method_of_contact" value="Email">
+        <label for="Email">Email</label>
+        <input type="checkbox" id="Phone call" name="method _of_contact" value="phone call">
+        <label for="Phone call">Phone call</label>
+        <input type="checkbox" id="text message" name="method_of_contact" value="text message">
+        <label for="text message">text message</label>
+        <input type="checkbox" id="Discord" name="method_of_contact" value="Discord">
+        <label for="Discord">Discord</label><br><br>
+
+        <label for="appt-date">Appointment Date</label>
+        <input type="date" id="appt-date" name="appt-date" required min="2026-06-12"><br><br>
+            <label for="appt-time">Appointment Time</label>
+            <input type="time" id="appt-time" name="appt-time" required min="08:00" max="18:00"/><br><br>
+
+            <label for="budget">Budget range (USD)</label>
+            <input type="number" id="budget" name="budget" placeholder="e.g. 6000" min="1000" max="50000" step="1000"/><br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend><h3><b>Message and Agreement</b></h3></legend>
+            <label for="message">Additional Information</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" placeholder="Type your message here..." rows="5" cols="50" minlength="10" maxlength="500"></textarea><br><br>
+
+            <input type="checkbox" id="terms" name="terms" required/>
+            <label for="terms">I agree to the Terms and Conditions</label>
+
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+    </fieldset>
+
+    
+
+</form>
+</body>
+</html>
